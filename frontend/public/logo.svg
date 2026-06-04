@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <rect width="48" height="48" rx="12" fill="#0D0F1A"/>
+  <rect x="4" y="4" width="40" height="40" rx="10" fill="#16213E"/>
+  <!-- N letter -->
+  <text x="8" y="34" font-family="serif" font-size="28" font-weight="700" fill="#E94560">N</text>
+  <!-- AI spark -->
+  <circle cx="38" cy="10" r="5" fill="#4FC3F7" opacity="0.9"/>
+  <path d="M38 6 L39 9.5 L38 13 L37 9.5 Z" fill="white" opacity="0.8"/>
+  <path d="M34 10 L37.5 11 L42 10 L37.5 9 Z" fill="white" opacity="0.8"/>
+  <!-- Accent lines simulating news columns -->
+  <rect x="8" y="36" width="32" height="2" rx="1" fill="#E94560" opacity="0.7"/>
+  <rect x="8" y="40" width="20" height="2" rx="1" fill="#4FC3F7" opacity="0.5"/>
+</svg>
